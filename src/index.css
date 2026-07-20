@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;600;700&family=Heebo:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Frank Ruhl Libre", Georgia, serif;
+  --font-sans: "Heebo", system-ui, sans-serif;
+
+  /* Warm cream & sand from the coach session */
+  --color-cream: #F7F3EE;
+  --color-cream-dark: #EDE6DC;
+  --color-sand: #D7C4A3;
+  --color-sand-dark: #C9B48F;
+
+  /* Sage green from the plants in the photo */
+  --color-sage: #5B7052;
+  --color-sage-dark: #4A5D44;
+  --color-sage-light: #7A8F72;
+
+  /* Golden-hour mustard from the hero */
+  --color-gold: #C9A852;
+  --color-gold-dark: #A8863E;
+
+  /* Copper accent from the portrait */
+  --color-copper: #A85628;
+  --color-copper-dark: #8F471F;
+
+  /* Legacy aliases used across components */
+  --color-tan: #D7C4A3;
+  --color-tan-dark: #C9B48F;
+
+  /* Warm brown typography */
+  --color-ink: #3D332D;
+  --color-ink-muted: #70665E;
+  --color-ink-soft: #8A7F76;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream text-ink font-sans antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-serif font-medium tracking-tight text-ink;
+  }
+}
+
+@keyframes accordion-down {
+  from { height: 0; }
+  to { height: var(--radix-accordion-content-height); }
+}
+
+@keyframes accordion-up {
+  from { height: var(--radix-accordion-content-height); }
+  to { height: 0; }
+}
+
+@utility animate-accordion-down {
+  animation: accordion-down 0.2s ease-out;
+}
+
+@utility animate-accordion-up {
+  animation: accordion-up 0.2s ease-out;
+}
