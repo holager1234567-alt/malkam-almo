@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
+import { INTRO_MESSAGE, whatsappLink } from '@/lib/contact'
 
 const feelingCards = [
   'זקוקים לעזרה של גורם חיצוני עם עין נקייה ולא שיפוטית',
@@ -100,7 +101,13 @@ export function PainPoints() {
         </div>
 
         <Button asChild size="lg" className="mt-12 sm:mt-14">
-          <a href="#contact">הגיע הזמן לבחור בעצמי</a>
+          <a
+            href={whatsappLink(INTRO_MESSAGE)}
+            target="_blank"
+            rel="noreferrer"
+          >
+            הגיע הזמן לבחור בעצמי
+          </a>
         </Button>
       </div>
     </section>

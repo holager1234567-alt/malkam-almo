@@ -7,7 +7,7 @@ import { Principles } from '@/components/sections/Principles'
 import { MainOffer } from '@/components/sections/MainOffer'
 import { Faq } from '@/components/sections/Faq'
 import { Contact } from '@/components/sections/Contact'
-import { FloatingCta } from '@/components/sections/FloatingCta'
+import { INTRO_MESSAGE, whatsappLink } from '@/lib/contact'
 
 export default function App() {
   return (
@@ -27,7 +27,12 @@ export default function App() {
             <a href="#faq" className="hover:text-ink">
               שאלות
             </a>
-            <a href="#contact" className="hover:text-ink">
+            <a
+              href={whatsappLink(INTRO_MESSAGE)}
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-ink"
+            >
               צור קשר
             </a>
           </nav>
@@ -49,8 +54,6 @@ export default function App() {
       <footer className="bg-ink px-6 py-6 text-center text-sm text-cream/70">
         © {new Date().getFullYear()} מלקם אלמו, אימון רגשי בשיטת MBTR
       </footer>
-
-      <FloatingCta />
     </div>
   )
 }

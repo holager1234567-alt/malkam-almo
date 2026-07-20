@@ -11,7 +11,7 @@ export function Contact() {
       />
       <div className="absolute inset-0 bg-sand/80" />
 
-      <div className="relative z-10 mx-auto flex max-w-2xl flex-col items-center px-6 py-20 text-center text-ink lg:py-28">
+      <div className="relative z-10 mx-auto flex max-w-2xl flex-col items-center px-6 py-16 text-center text-ink lg:py-24">
         <h2 className="font-serif text-3xl leading-tight tracking-wide sm:text-4xl lg:text-5xl">
           First you have the wood
           <br />

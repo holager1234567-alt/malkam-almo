@@ -51,7 +51,13 @@ export function Hero() {
             </a>
           </Button>
           <Button asChild variant="outline" size="sm">
-            <a href="#process">אני רוצה לשמוע עוד על התהליך</a>
+            <a
+              href={whatsappLink(INTRO_MESSAGE)}
+              target="_blank"
+              rel="noreferrer"
+            >
+              אני רוצה לשמוע עוד על התהליך
+            </a>
           </Button>
         </div>
       </div>
