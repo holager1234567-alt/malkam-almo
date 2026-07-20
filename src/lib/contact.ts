@@ -1,5 +1,5 @@
-/** עדכני כאן את מספר הוואטסאפ שלך (בפורמט בינלאומי בלי +) */
-export const WHATSAPP_NUMBER = '972500000000'
+/** מספר וואטסאפ בפורמט בינלאומי בלי + */
+export const WHATSAPP_NUMBER = '972548362046'
 
 export const whatsappLink = (message: string) =>
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`
